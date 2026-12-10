@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://ieltsboost.bilol-pos.workers.dev
+Sitemap: https://ieltsboost.bilol-pos.workers.dev/sitemap.xml
