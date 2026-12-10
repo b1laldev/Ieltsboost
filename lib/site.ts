@@ -1,0 +1,57 @@
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://b1laldev.github.io/Ieltsboost"
+).replace(/\/$/, "");
+
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/Ieltsboost";
+
+export const asset = (p: string) => `${BASE_PATH}${p}`;
+
+export const NAME = "Anaskhon Yunusov";
+export const BRAND = "IELTS Boost";
+
+export const TELEGRAM = "https://t.me/Yunusov_A1";
+export const CHANNEL = "https://t.me/ieltsboost1";
+export const MAPS = "https://share.google/snXbclURrYmCC25tC";
+
+export const FAQ = [
+  {
+    q: "Who is Anaskhon Yunusov?",
+    a: "Anaskhon Yunusov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 7.0 (C1), and completed British Council IELTS teacher training on Writing and Speaking.",
+  },
+  {
+    q: "What is IELTS Boost?",
+    a: "IELTS Boost is Anaskhon Yunusov's IELTS preparation project: offline courses and a Telegram channel focused on Listening, Reading, Writing and Speaking.",
+  },
+  {
+    q: "How can I join the IELTS Boost offline courses?",
+    a: "Message @Yunusov_A1 on Telegram. You can also follow the IELTS Boost channel, @ieltsboost1, for updates.",
+  },
+  {
+    q: "What results do IELTS Boost students get?",
+    a: "Recent students scored IELTS Academic overall 7.0 and 7.5, with Listening up to 8.0 and Reading up to 9.0.",
+  },
+];
+
+export const KEYWORDS = [
+  "Anaskhon Yunusov",
+  "Anaskhon Yunusov IELTS",
+  "Anaskhon Yunusov IELTS Boost",
+  "Anaskhan Yunusov",
+  "Anas Yunusov IELTS",
+  "Yunusov Anaskhon",
+  "Анасхон Юнусов",
+  "IELTS Boost",
+  "IELTSBoost",
+  "ielts boost uz",
+  "IELTS teacher",
+  "IELTS preparation",
+  "IELTS offline courses",
+  "IELTS kurslari",
+  "IELTS kursi",
+  "IELTS ustoz",
+  "IELTS speaking",
+  "IELTS writing",
+  "CELTA teacher",
+  "English teacher",
+  "ingliz tili o'qituvchisi",
+];
