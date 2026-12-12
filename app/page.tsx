@@ -163,7 +163,7 @@ export default function Home() {
             <Reveal><p className="eyebrow">03 — Students</p><h2>Student certificates</h2></Reveal>
           </div>
           <StudentCarousel items={STUDENTS.map((x) => ({ ...x, thumb: asset(`/img/students/${x.id}-thumb.webp`), full: asset(`/img/students/${x.id}-full.webp`) }))} />
-          <div className="wrap"><p className="note">Real IELTS Academic results of IELTS Boost students. Names, IDs and dates of birth are hidden. Tap a card to enlarge.</p></div>
+          <div className="wrap"><p className="note">Real IELTS Academic results of IELTS Boost students. Candidate IDs, dates of birth and girls’ photos are hidden. Tap a card to enlarge.</p></div>
         </section>
 
         <section id="faq" className="sec">

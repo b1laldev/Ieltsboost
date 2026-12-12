@@ -6,7 +6,7 @@ export type Student = {
   note?: string;
 };
 
-// Scores read from the students' IELTS Test Report Forms. Names, IDs, dates of birth and form numbers are masked in the images.
+// Scores read from the students' IELTS Test Report Forms. Candidate IDs and dates of birth are masked in the images.
 export const STUDENTS: Student[] = [
   { id: "s12", overall: "8.0", l: "8.5", r: "8.5", w: "7.0", s: "7.0", date: "Aug 2026" },
   { id: "s11", overall: "7.5", l: "8.0", r: "7.5", w: "7.0", s: "6.5", date: "Aug 2026" },
