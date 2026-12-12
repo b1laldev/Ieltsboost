@@ -20,12 +20,6 @@ const facts = [
   { k: "British Council", v: "IELTS teacher training seminar on Writing and Speaking, 7 hours, 13 May 2025." },
 ];
 
-const results = [
-  { id: "R. A.", date: "November 2026", overall: 7.0, s: { Listening: "8.0", Reading: "7.0", Writing: "7.0", Speaking: "6.0" } },
-  { id: "S. T.", date: "November 2026", overall: 7.0, s: { Listening: "8.0", Reading: "9.0*", Writing: "6.0", Speaking: "5.5" } },
-  { id: "S. M.", date: "August 2026", overall: 7.5, s: { Listening: "8.0", Reading: "7.5", Writing: "7.0", Speaking: "6.5" } },
-];
-
 const words = ["IELTS", "Speaking", "Writing", "Listening", "Reading", "CELTA", "Band 7+", "Offline courses"];
 
 const jsonLd = {
@@ -94,7 +88,6 @@ export default function Home() {
           <nav aria-label="Primary">
             <a href="#about">About</a>
             <a href="#students">Students</a>
-            <a href="#results">Results</a>
             <a href="#faq">FAQ</a>
           </nav>
           <div className="right">
@@ -173,32 +166,9 @@ export default function Home() {
           <div className="wrap"><p className="note">Real IELTS Academic results of IELTS Boost students. Names, IDs and dates of birth are hidden. Tap a card to enlarge.</p></div>
         </section>
 
-        <section id="results" className="sec">
-          <div className="wrap">
-            <Reveal><p className="eyebrow">04 — Results</p><h2>Recent student results</h2></Reveal>
-            <ul className="results">
-              {results.map((r, i) => (
-                <Reveal as="li" key={r.id + r.date} delay={i * 110} className="res">
-                  <div className="band"><b><CountUp to={r.overall} /></b><span>Overall</span></div>
-                  <div className="who"><h3>{r.id}</h3><p>IELTS Academic, {r.date}</p></div>
-                  <dl className="skills">
-                    {Object.entries(r.s).map(([k, v], j) => (
-                      <div key={k}>
-                        <dt>{k}</dt><dd>{v}</dd>
-                        <i className="bar" style={{ ["--w" as string]: `${(parseFloat(v) / 9) * 100}%`, ["--n" as string]: j }} />
-                      </div>
-                    ))}
-                  </dl>
-                </Reveal>
-              ))}
-            </ul>
-            <p className="note">* Reading score from an IELTS One Skill Retake.</p>
-          </div>
-        </section>
-
         <section id="faq" className="sec">
           <div className="wrap narrow">
-            <Reveal><p className="eyebrow">05 — FAQ</p><h2>Questions</h2></Reveal>
+            <Reveal><p className="eyebrow">04 — FAQ</p><h2>Questions</h2></Reveal>
             <div className="faq">
               {FAQ.map((f, i) => (
                 <Reveal key={f.q} delay={i * 60}>
@@ -215,7 +185,7 @@ export default function Home() {
         <section id="contact" className="sec cta">
           <div className="wrap">
             <Reveal>
-              <p className="eyebrow">06 — Contact</p>
+              <p className="eyebrow">05 — Contact</p>
               <h2 className="big">Ready to boost<br />your band?</h2>
               <p className="lead">To join an offline course, message <strong>@Yunusov_A1</strong> on Telegram.</p>
               <div className="actions">
