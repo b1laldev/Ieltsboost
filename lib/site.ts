@@ -16,7 +16,7 @@ export const MAPS = "https://share.google/snXbclURrYmCC25tC";
 export const FAQ = [
   {
     q: "Who is Anaskhon Yunusov?",
-    a: "Anaskhon Yunusov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 7.0 (C1), and completed British Council IELTS teacher training on Writing and Speaking.",
+    a: "Anaskhon Yunusov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.0, and completed British Council IELTS teacher training on Writing and Speaking.",
   },
   {
     q: "What is IELTS Boost?",
@@ -28,7 +28,7 @@ export const FAQ = [
   },
   {
     q: "What results do IELTS Boost students get?",
-    a: "Recent students scored IELTS Academic overall 7.0 and 7.5, with Listening up to 8.0 and Reading up to 9.0.",
+    a: "Recent students scored IELTS Academic overall up to 8.0, with Listening up to 8.5 and Reading up to 9.0 (One Skill Retake). Their real certificates are shown on the site.",
   },
 ];
 

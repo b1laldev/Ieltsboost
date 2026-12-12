@@ -5,7 +5,7 @@ import { SITE_URL, NAME, BRAND, KEYWORDS } from "@/lib/site";
 
 const title = `${NAME} — ${BRAND} | IELTS Teacher & Preparation Courses`;
 const description =
-  "Anaskhon Yunusov — IELTS Boost. English teacher with 10+ years of experience, Cambridge CELTA, IELTS 7.0. IELTS offline courses, Speaking & Writing preparation, real student results.";
+  "Anaskhon Yunusov — IELTS Boost. English teacher with 10+ years of experience, Cambridge CELTA, IELTS 8.0. IELTS offline courses, Speaking & Writing preparation, real student results.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL + "/"),

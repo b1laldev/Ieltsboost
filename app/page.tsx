@@ -3,18 +3,20 @@ import CountUp from "@/components/CountUp";
 import Effects from "@/components/Effects";
 import ThemeToggle from "@/components/ThemeToggle";
 import Certificates, { type Cert } from "@/components/Certificates";
+import StudentCarousel from "@/components/StudentCarousel";
+import { STUDENTS } from "@/lib/students";
 import { asset, SITE_URL, NAME, BRAND, TELEGRAM, CHANNEL, MAPS, FAQ } from "@/lib/site";
 
 const certs: Cert[] = [
   { src: asset("/img/celta.webp"), alt: "CELTA certificate, Cambridge Assessment English", title: "CELTA — Pass", meta: "Cambridge, Aug 2022" },
-  { src: asset("/img/ielts.webp"), alt: "IELTS Academic Test Report Form, January 2021", title: "IELTS Academic 7.0", meta: "Jan 2021" },
+  { src: asset("/img/ielts.webp"), alt: "IELTS Academic Test Report Form, January 2021", title: "IELTS Academic 7.0", meta: "Jan 2021 · earlier result" },
   { src: asset("/img/british-council.webp"), alt: "British Council IELTS Teacher Training Seminar certificate", title: "IELTS teacher training", meta: "British Council, May 2025" },
 ];
 
 const facts = [
   { k: "10+ years", v: "Teaching experience." },
   { k: "CELTA · Pass", v: "Cambridge English Level 5 Certificate in Teaching English to Speakers of Other Languages, August 2022." },
-  { k: "IELTS 7.0", v: "Academic, CEFR level C1, January 2021." },
+  { k: "IELTS 8.0", v: "Academic, latest result. Earlier result: 7.0, CEFR level C1, January 2021." },
   { k: "British Council", v: "IELTS teacher training seminar on Writing and Speaking, 7 hours, 13 May 2025." },
 ];
 
@@ -64,7 +66,7 @@ const jsonLd = {
       knowsAbout: ["IELTS", "CELTA", "English language teaching"],
       hasCredential: [
         { "@type": "EducationalOccupationalCredential", name: "Cambridge CELTA, Pass", credentialCategory: "certificate", recognizedBy: { "@type": "Organization", name: "Cambridge Assessment English" } },
-        { "@type": "EducationalOccupationalCredential", name: "IELTS Academic 7.0 (CEFR C1)", credentialCategory: "certificate" },
+        { "@type": "EducationalOccupationalCredential", name: "IELTS Academic 8.0", credentialCategory: "certificate" },
         { "@type": "EducationalOccupationalCredential", name: "IELTS Teacher Training Seminar, Writing and Speaking", credentialCategory: "certificate", recognizedBy: { "@type": "Organization", name: "British Council" } },
       ],
     },
@@ -91,6 +93,7 @@ export default function Home() {
           </a>
           <nav aria-label="Primary">
             <a href="#about">About</a>
+            <a href="#students">Students</a>
             <a href="#results">Results</a>
             <a href="#faq">FAQ</a>
           </nav>
@@ -105,23 +108,31 @@ export default function Home() {
         <section className="hero" id="top">
           <div className="spot" aria-hidden="true" />
           <div className="grid-bg" aria-hidden="true" />
-          <div className="wrap">
+          <div className="wrap hero-grid">
+            <div className="hero-copy">
             <p className="eyebrow">IELTS preparation</p>
             <h1>
               <span className="ln"><span>Anaskhon</span></span>
               <span className="ln"><span>Yunusov</span></span>
               <span className="sr">{` — ${BRAND}, IELTS teacher`}</span>
             </h1>
-            <p className="lead">English teacher, 10+ years. Cambridge&nbsp;CELTA. IELTS&nbsp;7.0.<br />Offline courses for the score you need.</p>
+            <p className="lead">English teacher, 10+ years. Cambridge&nbsp;CELTA. IELTS&nbsp;8.0.<br />Offline courses for the score you need.</p>
             <div className="actions">
               <a className="btn" href={TELEGRAM} target="_blank" rel="noopener">Join offline courses <span aria-hidden="true">→</span></a>
               <a className="btn ghost" href={CHANNEL} target="_blank" rel="noopener">Telegram channel</a>
             </div>
             <dl className="stats">
               <div><dt>Years teaching</dt><dd><CountUp to={10} decimals={0} suffix="+" /></dd></div>
-              <div><dt>IELTS Academic</dt><dd><CountUp to={7} /></dd></div>
-              <div><dt>Top student band</dt><dd><CountUp to={7.5} /></dd></div>
+              <div><dt>IELTS Academic</dt><dd><CountUp to={8} /></dd></div>
+              <div><dt>Top student band</dt><dd><CountUp to={8} /></dd></div>
             </dl>
+            </div>
+            <a className="hero-certs" href="#certificates" aria-label="View certificates">
+              {certs.map((c, i) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img key={c.src} className={`hc hc${i}`} src={c.src} alt="" width="360" height="480" fetchPriority={i === 1 ? "high" : "auto"} />
+              ))}
+            </a>
           </div>
           <div className="scroll" aria-hidden="true"><i /></div>
         </section>
@@ -154,9 +165,17 @@ export default function Home() {
           </div>
         </section>
 
+                <section id="students" className="sec sc-sec">
+          <div className="wrap">
+            <Reveal><p className="eyebrow">03 — Students</p><h2>Student certificates</h2></Reveal>
+          </div>
+          <StudentCarousel items={STUDENTS.map((x) => ({ ...x, thumb: asset(`/img/students/${x.id}-thumb.webp`), full: asset(`/img/students/${x.id}-full.webp`) }))} />
+          <div className="wrap"><p className="note">Real IELTS Academic results of IELTS Boost students. Names, IDs and dates of birth are hidden. Tap a card to enlarge.</p></div>
+        </section>
+
         <section id="results" className="sec">
           <div className="wrap">
-            <Reveal><p className="eyebrow">03 — Results</p><h2>Recent student results</h2></Reveal>
+            <Reveal><p className="eyebrow">04 — Results</p><h2>Recent student results</h2></Reveal>
             <ul className="results">
               {results.map((r, i) => (
                 <Reveal as="li" key={r.id + r.date} delay={i * 110} className="res">
@@ -179,7 +198,7 @@ export default function Home() {
 
         <section id="faq" className="sec">
           <div className="wrap narrow">
-            <Reveal><p className="eyebrow">04 — FAQ</p><h2>Questions</h2></Reveal>
+            <Reveal><p className="eyebrow">05 — FAQ</p><h2>Questions</h2></Reveal>
             <div className="faq">
               {FAQ.map((f, i) => (
                 <Reveal key={f.q} delay={i * 60}>
@@ -196,7 +215,7 @@ export default function Home() {
         <section id="contact" className="sec cta">
           <div className="wrap">
             <Reveal>
-              <p className="eyebrow">05 — Contact</p>
+              <p className="eyebrow">06 — Contact</p>
               <h2 className="big">Ready to boost<br />your band?</h2>
               <p className="lead">To join an offline course, message <strong>@Yunusov_A1</strong> on Telegram.</p>
               <div className="actions">
