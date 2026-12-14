@@ -3,14 +3,18 @@ import CountUp from "@/components/CountUp";
 import Effects from "@/components/Effects";
 import ThemeToggle from "@/components/ThemeToggle";
 import Certificates, { type Cert } from "@/components/Certificates";
+import HeroDeck from "@/components/HeroDeck";
+import MobileMenu from "@/components/MobileMenu";
+import StickyCta from "@/components/StickyCta";
+import ContactActions from "@/components/ContactActions";
 import StudentCarousel from "@/components/StudentCarousel";
 import { STUDENTS } from "@/lib/students";
 import { asset, SITE_URL, NAME, BRAND, TELEGRAM, CHANNEL, MAPS, FAQ } from "@/lib/site";
 
 const certs: Cert[] = [
-  { src: asset("/img/celta.webp"), alt: "CELTA certificate, Cambridge Assessment English", title: "CELTA — Pass", meta: "Cambridge, Aug 2022" },
-  { src: asset("/img/ielts.webp"), alt: "IELTS Academic Test Report Form, January 2021", title: "IELTS Academic 7.0", meta: "Jan 2021 · earlier result" },
-  { src: asset("/img/british-council.webp"), alt: "British Council IELTS Teacher Training Seminar certificate", title: "IELTS teacher training", meta: "British Council, May 2025" },
+  { src: asset("/img/celta.webp"), sm: asset("/img/celta-sm.webp"), alt: "CELTA certificate, Cambridge Assessment English", title: "CELTA — Pass", meta: "Cambridge, Aug 2022" },
+  { src: asset("/img/ielts.webp"), sm: asset("/img/ielts-sm.webp"), alt: "IELTS Academic Test Report Form, January 2021", title: "IELTS Academic 7.0", meta: "Jan 2021 · earlier result" },
+  { src: asset("/img/british-council.webp"), sm: asset("/img/british-council-sm.webp"), alt: "British Council IELTS Teacher Training Seminar certificate", title: "IELTS teacher training", meta: "British Council, May 2025" },
 ];
 
 const facts = [
@@ -65,6 +69,29 @@ const jsonLd = {
       ],
     },
     {
+      "@type": "Course",
+      "@id": `${SITE_URL}/#course`,
+      name: "IELTS preparation — offline course",
+      description: "Offline IELTS preparation course by Anaskhon Yunusov: Listening, Reading, Writing and Speaking.",
+      provider: { "@id": `${SITE_URL}/#org` },
+      instructor: { "@id": `${SITE_URL}/#person` },
+      inLanguage: "en",
+      educationalLevel: "Intermediate to advanced",
+      teaches: ["IELTS Listening", "IELTS Reading", "IELTS Writing", "IELTS Speaking"],
+      hasCourseInstance: { "@type": "CourseInstance", courseMode: "onsite", instructor: { "@id": `${SITE_URL}/#person` } },
+      url: `${SITE_URL}/#contact`,
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/#webpage`,
+      url: `${SITE_URL}/`,
+      name: `${NAME} — ${BRAND}`,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      about: { "@id": `${SITE_URL}/#person` },
+      primaryImageOfPage: { "@type": "ImageObject", url: `${SITE_URL}/opengraph-image.png`, width: 1200, height: 630 },
+      inLanguage: "en",
+    },
+    {
       "@type": "FAQPage",
       mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     },
@@ -87,12 +114,14 @@ export default function Home() {
           </a>
           <nav aria-label="Primary">
             <a href="#about">About</a>
+            <a href="#certificates">Certificates</a>
             <a href="#students">Students</a>
             <a href="#faq">FAQ</a>
           </nav>
           <div className="right">
             <a className="btn sm" href={TELEGRAM} target="_blank" rel="noopener">Join</a>
             <ThemeToggle />
+            <MobileMenu telegram={TELEGRAM} />
           </div>
         </div>
       </header>
@@ -101,31 +130,27 @@ export default function Home() {
         <section className="hero" id="top">
           <div className="spot" aria-hidden="true" />
           <div className="grid-bg" aria-hidden="true" />
+          <div className="blob b1" aria-hidden="true" /><div className="blob b2" aria-hidden="true" />
           <div className="wrap hero-grid">
             <div className="hero-copy">
-            <p className="eyebrow">IELTS preparation</p>
-            <h1>
-              <span className="ln"><span>Anaskhon</span></span>
-              <span className="ln"><span>Yunusov</span></span>
-              <span className="sr">{` — ${BRAND}, IELTS teacher`}</span>
-            </h1>
-            <p className="lead">English teacher, 10+ years. Cambridge&nbsp;CELTA. IELTS&nbsp;8.0.<br />Offline courses for the score you need.</p>
-            <div className="actions">
-              <a className="btn" href={TELEGRAM} target="_blank" rel="noopener">Join offline courses <span aria-hidden="true">→</span></a>
-              <a className="btn ghost" href={CHANNEL} target="_blank" rel="noopener">Telegram channel</a>
+              <p className="eyebrow">IELTS preparation</p>
+              <h1>
+                <span className="ln"><span>Anaskhon</span></span>
+                <span className="ln"><span>Yunusov</span></span>
+                <span className="sr">{` — ${BRAND}, IELTS teacher`}</span>
+              </h1>
+              <p className="lead">English teacher, 10+ years. Cambridge&nbsp;CELTA. IELTS&nbsp;8.0. Offline courses for the score you need.</p>
+              <div className="actions">
+                <a className="btn" href={TELEGRAM} target="_blank" rel="noopener">Join offline courses <span aria-hidden="true">→</span></a>
+                <a className="btn ghost" href={CHANNEL} target="_blank" rel="noopener">Telegram channel</a>
+              </div>
             </div>
+            <HeroDeck items={certs.map((c) => ({ src: c.sm, alt: c.alt, title: c.title, meta: c.meta }))} />
             <dl className="stats">
               <div><dt>Years teaching</dt><dd><CountUp to={10} decimals={0} suffix="+" /></dd></div>
               <div><dt>IELTS Academic</dt><dd><CountUp to={8} /></dd></div>
               <div><dt>Top student band</dt><dd><CountUp to={8} /></dd></div>
             </dl>
-            </div>
-            <a className="hero-certs" href="#certificates" aria-label="View certificates">
-              {certs.map((c, i) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img key={c.src} className={`hc hc${i}`} src={c.src} alt="" width="360" height="480" fetchPriority={i === 1 ? "high" : "auto"} />
-              ))}
-            </a>
           </div>
           <div className="scroll" aria-hidden="true"><i /></div>
         </section>
@@ -184,6 +209,7 @@ export default function Home() {
 
         <section id="contact" className="sec cta">
           <div className="wrap">
+            <div className="outline" aria-hidden="true"><span>IELTS BOOST · IELTS BOOST · IELTS BOOST · IELTS BOOST ·</span></div>
             <Reveal>
               <p className="eyebrow">05 — Contact</p>
               <h2 className="big">Ready to boost<br />your band?</h2>
@@ -192,6 +218,8 @@ export default function Home() {
                 <a className="btn" href={TELEGRAM} target="_blank" rel="noopener">Message @Yunusov_A1 <span aria-hidden="true">→</span></a>
                 <a className="btn ghost" href={MAPS} target="_blank" rel="noopener">Location on Google Maps</a>
               </div>
+              <ContactActions handle="@Yunusov_A1" url={CHANNEL} title={`${NAME} — ${BRAND}`} />
+              <p className="uz" lang="uz">IELTS Boost — Anaskhon Yunusov bilan IELTS ga tayyorlanish: offline kurslar, Speaking va Writing. Yozilish uchun Telegram: @Yunusov_A1.</p>
             </Reveal>
           </div>
         </section>
@@ -203,6 +231,7 @@ export default function Home() {
           <span className="links"><a href={TELEGRAM} target="_blank" rel="noopener">Telegram</a><a href={CHANNEL} target="_blank" rel="noopener">Channel</a></span>
         </div>
       </footer>
+      <StickyCta href={TELEGRAM} />
     </>
   );
 }
