@@ -11,7 +11,7 @@ export const BRAND = "IELTS Boost";
 
 export const TELEGRAM = "https://t.me/Yunusov_A1";
 export const CHANNEL = "https://t.me/ieltsboost1";
-export const MAPS = "https://share.google/snXbclURrYmCC25tC";
+export const MAPS = "https://maps.app.goo.gl/BWqTb2QsSezvQzsQ9";
 
 export const FAQ = [
   {
