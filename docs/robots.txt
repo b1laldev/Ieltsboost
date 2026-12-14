@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://b1laldev.github.io/Ieltsboost
+Sitemap: https://b1laldev.github.io/Ieltsboost/sitemap.xml
