@@ -332,3 +332,10 @@ html[data-menu] .top{backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 .brand{position:relative;z-index:50}
 .cta{padding-bottom:clamp(7rem,22vw,14rem)}
 .outline{bottom:-.3em;-webkit-text-stroke-color:color-mix(in srgb,var(--fg) 10%,transparent)}
+
+/* certificates: fix overflow/stretch on phones */
+.certs figure,.cert{min-width:0}
+.cert img{width:100%;height:auto;aspect-ratio:5/7;object-fit:cover;object-position:top}
+@media (max-width:40rem){
+  .certs figure{flex:0 0 min(74%,17rem);width:min(74%,17rem)}
+}
