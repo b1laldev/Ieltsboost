@@ -4,9 +4,11 @@ import { useEffect, useRef } from "react";
 export type LbItem = { src: string; alt: string; caption: string };
 
 /** Shared modal viewer: arrows, keyboard, swipe left/right, backdrop click to close. */
+export type LbLabels = { close: string; prev: string; next: string; viewer: string };
+
 export default function Lightbox({
-  items, index, onClose, onStep,
-}: { items: LbItem[]; index: number | null; onClose: () => void; onStep: (n: number) => void }) {
+  items, index, onClose, onStep, labels,
+}: { items: LbItem[]; index: number | null; onClose: () => void; onStep: (n: number) => void; labels: LbLabels }) {
   const ref = useRef<HTMLDialogElement>(null);
   const start = useRef<{ x: number; y: number } | null>(null);
 
@@ -23,7 +25,7 @@ export default function Lightbox({
     <dialog
       ref={ref}
       className="lb"
-      aria-label="Certificate viewer"
+      aria-label={labels.viewer}
       onClose={onClose}
       onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}
       onKeyDown={(e) => { if (e.key === "ArrowRight") onStep(1); if (e.key === "ArrowLeft") onStep(-1); }}
@@ -42,9 +44,9 @@ export default function Lightbox({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={cur.src} alt={cur.alt} draggable={false} />
           <p>{cur.caption}</p>
-          <button type="button" className="x" onClick={onClose} aria-label="Close">×</button>
-          <button type="button" className="nav prev" onClick={() => onStep(-1)} aria-label="Previous">‹</button>
-          <button type="button" className="nav next" onClick={() => onStep(1)} aria-label="Next">›</button>
+          <button type="button" className="x" onClick={onClose} aria-label={labels.close}>×</button>
+          <button type="button" className="nav prev" onClick={() => onStep(-1)} aria-label={labels.prev}>‹</button>
+          <button type="button" className="nav next" onClick={() => onStep(1)} aria-label={labels.next}>›</button>
         </div>
       )}
     </dialog>

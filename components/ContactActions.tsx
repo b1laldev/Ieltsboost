@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 
-export default function ContactActions({ handle, url, title }: { handle: string; url: string; title: string }) {
+export default function ContactActions({ handle, url, title, labels }: { handle: string; url: string; title: string; labels: { copy: string; copied: string; share: string; channel: string } }) {
   const [copied, setCopied] = useState(false);
   const [canShare, setCanShare] = useState(false);
   useEffect(() => { setCanShare(typeof navigator.share === "function"); }, []);
@@ -16,9 +16,9 @@ export default function ContactActions({ handle, url, title }: { handle: string;
 
   return (
     <div className="actions sub">
-      <button type="button" className="btn ghost" onClick={copy} aria-live="polite">{copied ? "Copied ✓" : `Copy ${handle}`}</button>
-      {canShare && <button type="button" className="btn ghost" onClick={share}>Share this page</button>}
-      <a className="btn ghost" href={url} target="_blank" rel="noopener">Open Telegram channel</a>
+      <button type="button" className="btn ghost" onClick={copy} aria-live="polite">{copied ? labels.copied : labels.copy}</button>
+      {canShare && <button type="button" className="btn ghost" onClick={share}>{labels.share}</button>}
+      <a className="btn ghost" href={url} target="_blank" rel="noopener">{labels.channel}</a>
     </div>
   );
 }

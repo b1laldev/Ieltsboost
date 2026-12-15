@@ -1,17 +1,23 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import type { Student } from "@/lib/students";
-import Lightbox from "./Lightbox";
+import Lightbox, { type LbLabels } from "./Lightbox";
 
 type Item = Student & { thumb: string; full: string };
 
 const SPEED = 38; // px per second
 
 /** Auto-scrolling, swipeable, endlessly looping strip. */
-export default function StudentCarousel({ items }: { items: Item[] }) {
+export type StudentLabels = {
+  region: string; result: string; overall: string; open: string; retake: string; months: string[];
+  skills: { l: string; r: string; w: string; s: string };
+};
+
+export default function StudentCarousel({ items, labels, lb }: { items: Item[]; labels: StudentLabels; lb: LbLabels }) {
   const box = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState<number | null>(null);
-  const alt = (s: Item) => `IELTS Academic result: overall ${s.overall}, Listening ${s.l}, Reading ${s.r}, Writing ${s.w}, Speaking ${s.s}, ${s.date}`;
+  const date = (d: string) => { const [y, m] = d.split("-"); return `${labels.months[+m - 1]} ${y}`; };
+  const alt = (s: Item) => `${labels.result}: ${labels.overall} ${s.overall}, ${labels.skills.l} ${s.l}, ${labels.skills.r} ${s.r}, ${labels.skills.w} ${s.w}, ${labels.skills.s} ${s.s}, ${date(s.date)}`;
 
   useEffect(() => {
     const el = box.current;
@@ -86,7 +92,7 @@ export default function StudentCarousel({ items }: { items: Item[] }) {
 
   return (
     <>
-      <div className="sc" ref={box} role="region" aria-label="Student IELTS certificates" tabIndex={-1}>
+      <div className="sc" ref={box} role="region" aria-label={labels.region} tabIndex={-1}>
         <div className="sc-track">
           {[0, 1].map((copy) => (
             <ul key={copy} aria-hidden={copy === 1 ? true : undefined}>
@@ -97,7 +103,7 @@ export default function StudentCarousel({ items }: { items: Item[] }) {
                     className="sc-card"
                     tabIndex={copy === 1 ? -1 : 0}
                     onClick={(e) => { if ((e.currentTarget.closest(".sc") as HTMLElement)?.dataset.dragged) return; setOpen(i); }}
-                    aria-label={`Open certificate, overall ${s.overall}`}
+                    aria-label={`${labels.open} ${s.overall}`}
                   >
                     <span className="sc-img">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -106,7 +112,7 @@ export default function StudentCarousel({ items }: { items: Item[] }) {
                     <span className="sc-meta">
                       <b>{s.overall}</b>
                       <span>
-                        <em>Overall · {s.date}</em>
+                        <em>{labels.overall} · {date(s.date)}</em>
                         <small>L {s.l} · R {s.r} · W {s.w} · S {s.s}</small>
                       </span>
                     </span>
@@ -118,10 +124,11 @@ export default function StudentCarousel({ items }: { items: Item[] }) {
         </div>
       </div>
       <Lightbox
-        items={items.map((s) => ({ src: s.full, alt: alt(s), caption: `Overall ${s.overall} · L ${s.l} · R ${s.r} · W ${s.w} · S ${s.s} · ${s.date}${s.note ? ` · ${s.note}` : ""}` }))}
+        items={items.map((s) => ({ src: s.full, alt: alt(s), caption: `${labels.overall} ${s.overall} · L ${s.l} · R ${s.r} · W ${s.w} · S ${s.s} · ${date(s.date)}${s.retake ? ` · ${labels.retake}` : ""}` }))}
         index={open}
         onClose={() => setOpen(null)}
         onStep={step}
+        labels={lb}
       />
     </>
   );

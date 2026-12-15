@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties } from "re
 export type DeckItem = { src: string; alt: string; title: string; meta: string };
 
 /** Swipeable stack of certificates: drag/swipe the top card away and the next one comes forward. */
-export default function HeroDeck({ items }: { items: DeckItem[] }) {
+export default function HeroDeck({ items, labels }: { items: DeckItem[]; labels: { aria: string; prev: string; next: string; swipe: string } }) {
   const n = items.length;
   const [order, setOrder] = useState(() => items.map((_, i) => i));
   const [drag, setDrag] = useState<{ i: number; x: number; y: number; fly?: number } | null>(null);
@@ -75,7 +75,7 @@ export default function HeroDeck({ items }: { items: DeckItem[] }) {
       ref={rootRef}
       role="group"
       aria-roledescription="carousel"
-      aria-label="Certificates. Swipe or use arrow keys."
+      aria-label={labels.aria}
       tabIndex={0}
       onKeyDown={onKey}
       onPointerEnter={(e) => { if (e.pointerType === "mouse") hover.current = true; }}
@@ -112,17 +112,17 @@ export default function HeroDeck({ items }: { items: DeckItem[] }) {
         })}
       </div>
       <div className="deck-ui">
-        <button type="button" className="dbtn" onClick={() => { setTouched(true); advance(-1); }} aria-label="Previous certificate">‹</button>
+        <button type="button" className="dbtn" onClick={() => { setTouched(true); advance(-1); }} aria-label={labels.prev}>‹</button>
         <p className="deck-cap" aria-live="polite">
           <strong>{items[order[0]].title}</strong>
           <span>{items[order[0]].meta}</span>
         </p>
-        <button type="button" className="dbtn" onClick={() => { setTouched(true); advance(1); }} aria-label="Next certificate">›</button>
+        <button type="button" className="dbtn" onClick={() => { setTouched(true); advance(1); }} aria-label={labels.next}>›</button>
       </div>
       <div className="deck-dots" aria-hidden="true">
         {items.map((_, i) => <i key={i} className={order[0] === i ? "on" : ""} />)}
       </div>
-      <p className="deck-hint" aria-hidden="true">Swipe the card</p>
+      <p className="deck-hint" aria-hidden="true">{labels.swipe}</p>
     </div>
   );
 }
