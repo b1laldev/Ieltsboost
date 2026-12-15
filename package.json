@@ -5,7 +5,7 @@
   "description": "IELTS Boost — Anaskhon Yunusov, IELTS teacher",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/manifest.mjs",
     "start": "npx serve out"
   },
   "dependencies": {
