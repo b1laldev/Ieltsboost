@@ -8,4 +8,4 @@ npm run dev      # local
 npm run build    # static site in ./out
 ```
 
-Env (optional): `NEXT_PUBLIC_SITE_URL` (canonical URL) and `NEXT_PUBLIC_BASE_PATH` (`""` for a custom/root domain, default `/Ieltsboost` for GitHub Pages).
+Env (optional): `NEXT_PUBLIC_SITE_URL` (canonical URL) and `NEXT_PUBLIC_BASE_PATH` (default `""` = custom domain at root; use `/Ieltsboost` for the github.io project URL).

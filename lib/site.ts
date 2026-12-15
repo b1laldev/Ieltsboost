@@ -1,8 +1,8 @@
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://b1laldev.github.io/Ieltsboost"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://ieltsboost.site"
 ).replace(/\/$/, "");
 
-export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/Ieltsboost";
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const asset = (p: string) => `${BASE_PATH}${p}`;
 
