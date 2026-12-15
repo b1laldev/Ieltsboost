@@ -16,7 +16,7 @@ export const MAPS = "https://maps.app.goo.gl/BWqTb2QsSezvQzsQ9";
 export const FAQ = [
   {
     q: "Who is Anaskhon Yunusov?",
-    a: "Anaskhon Yunusov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.0, and completed British Council IELTS teacher training on Writing and Speaking.",
+    a: "Anaskhon Yunusov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.5, and completed British Council IELTS teacher training on Writing and Speaking.",
   },
   {
     q: "What is IELTS Boost?",

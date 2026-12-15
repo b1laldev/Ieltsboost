@@ -167,7 +167,7 @@ export default function Home({ locale }: { locale: Locale }) {
             />
             <dl className="stats">
               <div><dt>{t.hero.years}</dt><dd><CountUp to={10} decimals={0} suffix="+" /></dd></div>
-              <div><dt>{t.hero.academic}</dt><dd><CountUp to={8} /></dd></div>
+              <div><dt>{t.hero.academic}</dt><dd><CountUp to={8.5} /></dd></div>
               <div><dt>{t.hero.top}</dt><dd><CountUp to={8} /></dd></div>
             </dl>
           </div>
