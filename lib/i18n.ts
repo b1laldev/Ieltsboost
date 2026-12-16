@@ -30,6 +30,7 @@ const en = {
     swipe: "Swipe the card",
     stickyCta: "Join offline courses",
     lang: "Language",
+    toTop: "Back to top",
   },
   nav: { about: "About", certificates: "Certificates", students: "Students", faq: "FAQ", contact: "Contact" },
   hero: {
@@ -141,6 +142,7 @@ const uz: Dict = {
     swipe: "Kartani suring",
     stickyCta: "Offline kursga yozilish",
     lang: "Til",
+    toTop: "Yuqoriga qaytish",
   },
   nav: { about: "Haqida", certificates: "Sertifikatlar", students: "O‘quvchilar", faq: "Savollar", contact: "Aloqa" },
   hero: {

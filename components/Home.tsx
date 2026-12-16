@@ -115,7 +115,7 @@ export default function Home({ locale }: { locale: Locale }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildLd(locale)) }} />
-      <Effects />
+      <Effects topLabel={t.ui.toTop} />
       <a className="skip" href="#main">{t.ui.skip}</a>
 
       <header className="top">
@@ -178,6 +178,11 @@ export default function Home({ locale }: { locale: Locale }) {
           <div className="track">
             {[0, 1].map((n) => (
               <ul key={n}>{t.words.map((w) => <li key={w}>{w}</li>)}</ul>
+            ))}
+          </div>
+          <div className="track rev">
+            {[0, 1].map((n) => (
+              <ul key={n}>{[...t.words].reverse().map((w) => <li key={w}>{w}</li>)}</ul>
             ))}
           </div>
         </div>
