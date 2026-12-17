@@ -13,7 +13,7 @@ import { STUDENTS } from "@/lib/students";
 import { asset, SITE_URL, NAME, BRAND, TELEGRAM, CHANNEL, MAPS } from "@/lib/site";
 import { dicts, localePath, type Locale } from "@/lib/i18n";
 
-const CERT_FILES = ["celta", "ielts", "british-council"] as const;
+const CERT_FILES = ["ielts-2026", "celta", "british-council", "ielts-retake-2025", "ielts-2025", "duolingo", "cefr"] as const;
 
 function buildLd(locale: Locale) {
   const t = dicts[locale];
@@ -27,7 +27,7 @@ function buildLd(locale: Locale) {
         "@id": `${SITE_URL}/#website`,
         url: `${SITE_URL}/`,
         name: BRAND,
-        alternateName: ["IELTSBoost", "IELTS Boost Anaskhon Yunusov", `${NAME} IELTS`],
+        alternateName: ["IELTSBoost", "IELTS Boost Anasxon Yunosov", "IELTS Boost Anaskhon Yunusov", `${NAME} IELTS`],
         inLanguage: ["uz", "en"],
         publisher: { "@id": `${SITE_URL}/#org` },
       },
@@ -35,7 +35,7 @@ function buildLd(locale: Locale) {
         "@type": ["EducationalOrganization", "Organization"],
         "@id": `${SITE_URL}/#org`,
         name: BRAND,
-        alternateName: ["IELTSBoost", "IELTS Boost by Anaskhon Yunusov"],
+        alternateName: ["IELTSBoost", "IELTS Boost by Anasxon Yunosov", "IELTS Boost by Anaskhon Yunusov"],
         url: `${SITE_URL}/`,
         logo: `${SITE_URL}/img/logo.png`,
         image: `${SITE_URL}/img/logo.png`,
@@ -48,7 +48,7 @@ function buildLd(locale: Locale) {
         "@type": "Person",
         "@id": `${SITE_URL}/#person`,
         name: NAME,
-        alternateName: ["Anaskhon Yunusov IELTS", "Anaskhan Yunusov", "Анасхон Юнусов"],
+        alternateName: ["Anaskhon Yunusov", "Anaskhon Yunusov IELTS", "Anaskhan Yunusov", "Anasxon Yunusov", "Анасхон Юнусов"],
         jobTitle: t.ld.jobTitle,
         url: `${SITE_URL}/`,
         image: `${SITE_URL}/img/logo.png`,
@@ -151,8 +151,8 @@ export default function Home({ locale }: { locale: Locale }) {
             <div className="hero-copy">
               <p className="eyebrow">{t.hero.eyebrow}</p>
               <h1>
-                <span className="ln"><span>Anaskhon</span></span>
-                <span className="ln"><span>Yunusov</span></span>
+                <span className="ln"><span>Anasxon</span></span>
+                <span className="ln"><span>Yunosov</span></span>
                 <span className="sr">{` — ${BRAND}${t.hero.h1Suffix}`}</span>
               </h1>
               <p className="lead">{t.hero.lead}</p>
@@ -167,7 +167,7 @@ export default function Home({ locale }: { locale: Locale }) {
             />
             <dl className="stats">
               <div><dt>{t.hero.years}</dt><dd><CountUp to={10} decimals={0} suffix="+" /></dd></div>
-              <div><dt>{t.hero.academic}</dt><dd><CountUp to={8.5} /></dd></div>
+              <div><dt>{t.hero.academic}</dt><dd><CountUp to={8} /></dd></div>
               <div><dt>{t.hero.top}</dt><dd><CountUp to={8} /></dd></div>
             </dl>
           </div>

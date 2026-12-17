@@ -82,8 +82,8 @@ export default function HeroDeck({ items, labels }: { items: DeckItem[]; labels:
       onPointerLeave={() => { hover.current = false; }}
     >
       <div className="spin" aria-hidden="true">
-        <svg viewBox="0 0 120 120"><defs><path id="spin-c" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0" /></defs><text><textPath href="#spin-c">IELTS 8.5 · CELTA · BRITISH COUNCIL · </textPath></text></svg>
-        <b>8.5</b>
+        <svg viewBox="0 0 120 120"><defs><path id="spin-c" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0" /></defs><text><textPath href="#spin-c">IELTS 8.0 · CELTA · BRITISH COUNCIL · </textPath></text></svg>
+        <b>8.0</b>
       </div>
       <div className="deck-stage">
         {items.map((c, i) => {
