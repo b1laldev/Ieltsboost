@@ -28,7 +28,7 @@ export const FAQ = [
   },
   {
     q: "What results do IELTS Boost students get?",
-    a: "Recent students scored IELTS Academic overall up to 8.0, with Listening up to 8.5 and Reading up to 9.0 (One Skill Retake). Their real certificates are shown on the site.",
+    a: "Recent students scored IELTS Academic overall up to 8.5, with Listening up to 8.5 and Reading up to 9.0 (One Skill Retake). Their real certificates are shown on the site.",
   },
 ];
 

@@ -88,7 +88,7 @@ const en = {
       { q: "Who is Anasxon Yunosov?", a: "Anasxon Yunosov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.0, and completed British Council IELTS teacher training on Writing and Speaking." },
       { q: "What is IELTS Boost?", a: "IELTS Boost is Anasxon Yunosov's IELTS preparation project: offline courses and a Telegram channel focused on Listening, Reading, Writing and Speaking." },
       { q: "How can I join the IELTS Boost offline courses?", a: "Message @Yunusov_A1 on Telegram. You can also follow the IELTS Boost channel, @ieltsboost1, for updates." },
-      { q: "What results do IELTS Boost students get?", a: "Recent students scored IELTS Academic overall up to 8.0, with Listening up to 8.5 and Reading up to 9.0 (One Skill Retake). Their real certificates are shown on the site." },
+      { q: "What results do IELTS Boost students get?", a: "Recent students scored IELTS Academic overall up to 8.5, with Listening up to 8.5 and Reading up to 9.0 (One Skill Retake). Their real certificates are shown on the site." },
     ],
   },
   contact: {
@@ -205,7 +205,7 @@ const uz: Dict = {
       { q: "Anasxon Yunosov kim?", a: "Anasxon Yunosov — 10 yildan ortiq tajribaga ega ingliz tili o‘qituvchisi, o‘quvchilarni IELTS ga tayyorlaydi. U Cambridge CELTA (Pass, 2022) sertifikatiga ega, IELTS Academic 8.0 natijasini olgan va British Council’ning Writing va Speaking bo‘yicha IELTS o‘qituvchilar trening seminarida qatnashgan." },
       { q: "IELTS Boost nima?", a: "IELTS Boost — Anasxon Yunosovning IELTS ga tayyorlov loyihasi: offline kurslar va Telegram kanal. Listening, Reading, Writing va Speaking bo‘yicha tayyorlov." },
       { q: "IELTS Boost offline kurslariga qanday yozilsam bo‘ladi?", a: "Telegramda @Yunusov_A1 ga yozing. Yangiliklar uchun IELTS Boost kanaliga (@ieltsboost1) ham obuna bo‘lishingiz mumkin." },
-      { q: "IELTS Boost o‘quvchilari qanday natijalarga erishadi?", a: "So‘nggi o‘quvchilar IELTS Academic bo‘yicha umumiy 8.0 gacha, Listening bo‘yicha 8.5 gacha va Reading bo‘yicha 9.0 gacha (One Skill Retake) ball olishgan. Ularning haqiqiy sertifikatlari saytda ko‘rsatilgan." },
+      { q: "IELTS Boost o‘quvchilari qanday natijalarga erishadi?", a: "So‘nggi o‘quvchilar IELTS Academic bo‘yicha umumiy 8.5 gacha, Listening bo‘yicha 8.5 gacha va Reading bo‘yicha 9.0 gacha (One Skill Retake) ball olishgan. Ularning haqiqiy sertifikatlari saytda ko‘rsatilgan." },
     ],
   },
   contact: {
