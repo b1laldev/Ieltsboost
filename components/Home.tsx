@@ -27,7 +27,7 @@ function buildLd(locale: Locale) {
         "@id": `${SITE_URL}/#website`,
         url: `${SITE_URL}/`,
         name: BRAND,
-        alternateName: ["IELTSBoost", "IELTS Boost Anasxon Yunosov", "IELTS Boost Anaskhon Yunusov", `${NAME} IELTS`],
+        alternateName: ["IELTSBoost", "IELTS Boost Anasxon Yunusov", "IELTS Boost Anasxon Yunosov", "IELTS Boost Anaskhon Yunusov", `${NAME} IELTS`],
         inLanguage: ["uz", "en"],
         publisher: { "@id": `${SITE_URL}/#org` },
       },
@@ -35,7 +35,7 @@ function buildLd(locale: Locale) {
         "@type": ["EducationalOrganization", "Organization"],
         "@id": `${SITE_URL}/#org`,
         name: BRAND,
-        alternateName: ["IELTSBoost", "IELTS Boost by Anasxon Yunosov", "IELTS Boost by Anaskhon Yunusov"],
+        alternateName: ["IELTSBoost", "IELTS Boost by Anasxon Yunusov", "IELTS Boost by Anaskhon Yunusov"],
         url: `${SITE_URL}/`,
         logo: `${SITE_URL}/img/logo.png`,
         image: `${SITE_URL}/img/logo.png`,
@@ -48,7 +48,7 @@ function buildLd(locale: Locale) {
         "@type": "Person",
         "@id": `${SITE_URL}/#person`,
         name: NAME,
-        alternateName: ["Anaskhon Yunusov", "Anaskhon Yunusov IELTS", "Anaskhan Yunusov", "Anasxon Yunusov", "Анасхон Юнусов"],
+        alternateName: ["Anaskhon Yunusov", "Anaskhon Yunusov IELTS", "Anaskhan Yunusov", "Anasxon Yunosov", "Анасхон Юнусов"],
         jobTitle: t.ld.jobTitle,
         url: `${SITE_URL}/`,
         image: `${SITE_URL}/img/logo.png`,
@@ -152,7 +152,7 @@ export default function Home({ locale }: { locale: Locale }) {
               <p className="eyebrow">{t.hero.eyebrow}</p>
               <h1>
                 <span className="ln"><span>Anasxon</span></span>
-                <span className="ln"><span>Yunosov</span></span>
+                <span className="ln"><span>Yunusov</span></span>
                 <span className="sr">{` — ${BRAND}${t.hero.h1Suffix}`}</span>
               </h1>
               <p className="lead">{t.hero.lead}</p>

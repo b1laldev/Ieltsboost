@@ -6,9 +6,9 @@ const en = {
   htmlLang: "en",
   ogLocale: "en_US",
   meta: {
-    title: "Anasxon Yunosov — IELTS Boost | IELTS Teacher & Preparation Courses",
+    title: "Anasxon Yunusov — IELTS Boost | IELTS Teacher & Preparation Courses",
     description:
-      "Anasxon Yunosov — IELTS Boost. English teacher with 10+ years of experience, Cambridge CELTA, IELTS 8.0. IELTS offline courses, Speaking & Writing preparation, real student results.",
+      "Anasxon Yunusov — IELTS Boost. English teacher with 10+ years of experience, Cambridge CELTA, IELTS 8.0. IELTS offline courses, Speaking & Writing preparation, real student results.",
   },
   ui: {
     skip: "Skip to content",
@@ -85,8 +85,8 @@ const en = {
     eyebrow: "04 — FAQ",
     h2: "Questions",
     items: [
-      { q: "Who is Anasxon Yunosov?", a: "Anasxon Yunosov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.0, and completed British Council IELTS teacher training on Writing and Speaking." },
-      { q: "What is IELTS Boost?", a: "IELTS Boost is Anasxon Yunosov's IELTS preparation project: offline courses and a Telegram channel focused on Listening, Reading, Writing and Speaking." },
+      { q: "Who is Anasxon Yunusov?", a: "Anasxon Yunusov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.0, and completed British Council IELTS teacher training on Writing and Speaking." },
+      { q: "What is IELTS Boost?", a: "IELTS Boost is Anasxon Yunusov's IELTS preparation project: offline courses and a Telegram channel focused on Listening, Reading, Writing and Speaking." },
       { q: "How can I join the IELTS Boost offline courses?", a: "Message @Yunusov_A1 on Telegram. You can also follow the IELTS Boost channel, @ieltsboost1, for updates." },
       { q: "What results do IELTS Boost students get?", a: "Recent students scored IELTS Academic overall up to 8.5, with Listening up to 8.5 and Reading up to 9.0 (One Skill Retake). Their real certificates are shown on the site." },
     ],
@@ -104,12 +104,12 @@ const en = {
     channel: "Open Telegram channel",
     extra: "",
   },
-  footer: { rights: "© 2026 Anasxon Yunosov · IELTS Boost", telegram: "Telegram", channel: "Channel", powered: "Powered by" },
+  footer: { rights: "© 2026 Anasxon Yunusov · IELTS Boost", telegram: "Telegram", channel: "Channel", powered: "Powered by" },
   ld: {
-    orgDesc: "IELTS preparation: offline courses, Speaking and Writing, taught by Anasxon Yunosov.",
+    orgDesc: "IELTS preparation: offline courses, Speaking and Writing, taught by Anasxon Yunusov.",
     jobTitle: "IELTS teacher, English teacher",
     courseName: "IELTS preparation — offline course",
-    courseDesc: "Offline IELTS preparation course by Anasxon Yunosov: Listening, Reading, Writing and Speaking.",
+    courseDesc: "Offline IELTS preparation course by Anasxon Yunusov: Listening, Reading, Writing and Speaking.",
     level: "Intermediate to advanced",
     credCelta: "Cambridge CELTA, Pass",
     credIelts: "IELTS Academic 8.0",
@@ -123,9 +123,9 @@ const uz: Dict = {
   htmlLang: "uz",
   ogLocale: "uz_UZ",
   meta: {
-    title: "Anasxon Yunosov — IELTS Boost | IELTS o‘qituvchisi va tayyorlov kurslari",
+    title: "Anasxon Yunusov — IELTS Boost | IELTS o‘qituvchisi va tayyorlov kurslari",
     description:
-      "Anasxon Yunosov — IELTS Boost. 10+ yillik tajribali ingliz tili o‘qituvchisi, Cambridge CELTA, IELTS 8.0. IELTS offline kurslari, Speaking va Writing tayyorlov, o‘quvchilarning haqiqiy natijalari.",
+      "Anasxon Yunusov — IELTS Boost. 10+ yillik tajribali ingliz tili o‘qituvchisi, Cambridge CELTA, IELTS 8.0. IELTS offline kurslari, Speaking va Writing tayyorlov, o‘quvchilarning haqiqiy natijalari.",
   },
   ui: {
     skip: "Asosiy qismga o‘tish",
@@ -202,8 +202,8 @@ const uz: Dict = {
     eyebrow: "04 — Savollar",
     h2: "Ko‘p so‘raladigan savollar",
     items: [
-      { q: "Anasxon Yunosov kim?", a: "Anasxon Yunosov — 10 yildan ortiq tajribaga ega ingliz tili o‘qituvchisi, o‘quvchilarni IELTS ga tayyorlaydi. U Cambridge CELTA (Pass, 2022) sertifikatiga ega, IELTS Academic 8.0 natijasini olgan va British Council’ning Writing va Speaking bo‘yicha IELTS o‘qituvchilar trening seminarida qatnashgan." },
-      { q: "IELTS Boost nima?", a: "IELTS Boost — Anasxon Yunosovning IELTS ga tayyorlov loyihasi: offline kurslar va Telegram kanal. Listening, Reading, Writing va Speaking bo‘yicha tayyorlov." },
+      { q: "Anasxon Yunusov kim?", a: "Anasxon Yunusov — 10 yildan ortiq tajribaga ega ingliz tili o‘qituvchisi, o‘quvchilarni IELTS ga tayyorlaydi. U Cambridge CELTA (Pass, 2022) sertifikatiga ega, IELTS Academic 8.0 natijasini olgan va British Council’ning Writing va Speaking bo‘yicha IELTS o‘qituvchilar trening seminarida qatnashgan." },
+      { q: "IELTS Boost nima?", a: "IELTS Boost — Anasxon Yunusovning IELTS ga tayyorlov loyihasi: offline kurslar va Telegram kanal. Listening, Reading, Writing va Speaking bo‘yicha tayyorlov." },
       { q: "IELTS Boost offline kurslariga qanday yozilsam bo‘ladi?", a: "Telegramda @Yunusov_A1 ga yozing. Yangiliklar uchun IELTS Boost kanaliga (@ieltsboost1) ham obuna bo‘lishingiz mumkin." },
       { q: "IELTS Boost o‘quvchilari qanday natijalarga erishadi?", a: "So‘nggi o‘quvchilar IELTS Academic bo‘yicha umumiy 8.5 gacha, Listening bo‘yicha 8.5 gacha va Reading bo‘yicha 9.0 gacha (One Skill Retake) ball olishgan. Ularning haqiqiy sertifikatlari saytda ko‘rsatilgan." },
     ],
@@ -221,12 +221,12 @@ const uz: Dict = {
     channel: "Telegram kanalni ochish",
     extra: "",
   },
-  footer: { rights: "© 2026 Anasxon Yunosov · IELTS Boost", telegram: "Telegram", channel: "Kanal", powered: "Powered by" },
+  footer: { rights: "© 2026 Anasxon Yunusov · IELTS Boost", telegram: "Telegram", channel: "Kanal", powered: "Powered by" },
   ld: {
-    orgDesc: "IELTS ga tayyorlov: offline kurslar, Speaking va Writing. O‘qituvchi — Anasxon Yunosov.",
+    orgDesc: "IELTS ga tayyorlov: offline kurslar, Speaking va Writing. O‘qituvchi — Anasxon Yunusov.",
     jobTitle: "IELTS o‘qituvchisi, ingliz tili o‘qituvchisi",
     courseName: "IELTS ga tayyorlov — offline kurs",
-    courseDesc: "Anasxon Yunosovning IELTS ga tayyorlov offline kursi: Listening, Reading, Writing va Speaking.",
+    courseDesc: "Anasxon Yunusovning IELTS ga tayyorlov offline kursi: Listening, Reading, Writing va Speaking.",
     level: "O‘rta darajadan yuqori darajagacha",
     credCelta: "Cambridge CELTA, Pass",
     credIelts: "IELTS Academic 8.0",

@@ -6,7 +6,7 @@ export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const asset = (p: string) => `${BASE_PATH}${p}`;
 
-export const NAME = "Anasxon Yunosov";
+export const NAME = "Anasxon Yunusov";
 export const BRAND = "IELTS Boost";
 
 export const TELEGRAM = "https://t.me/Yunusov_A1";
@@ -15,12 +15,12 @@ export const MAPS = "https://maps.app.goo.gl/BWqTb2QsSezvQzsQ9";
 
 export const FAQ = [
   {
-    q: "Who is Anasxon Yunosov?",
-    a: "Anasxon Yunosov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.0, and completed British Council IELTS teacher training on Writing and Speaking.",
+    q: "Who is Anasxon Yunusov?",
+    a: "Anasxon Yunusov is an English teacher with 10+ years of teaching experience who prepares students for IELTS. He holds a Cambridge CELTA (Pass, 2022), scored IELTS Academic 8.0, and completed British Council IELTS teacher training on Writing and Speaking.",
   },
   {
     q: "What is IELTS Boost?",
-    a: "IELTS Boost is Anasxon Yunosov's IELTS preparation project: offline courses and a Telegram channel focused on Listening, Reading, Writing and Speaking.",
+    a: "IELTS Boost is Anasxon Yunusov's IELTS preparation project: offline courses and a Telegram channel focused on Listening, Reading, Writing and Speaking.",
   },
   {
     q: "How can I join the IELTS Boost offline courses?",
@@ -33,12 +33,13 @@ export const FAQ = [
 ];
 
 export const KEYWORDS = [
+  "Anasxon Yunusov",
+  "Anasxon Yunusov IELTS",
   "Anasxon Yunosov",
   "Anasxon Yunosov IELTS",
-  "Anasxon Yunosov IELTS Boost",
-  "Anasxon Yunusov",
+  "Anasxon Yunusov IELTS Boost",
   "Anasxon IELTS",
-  "Yunosov Anasxon",
+  "Yunusov Anasxon",
   "Anaskhon Yunusov",
   "Anaskhon Yunusov IELTS",
   "Anaskhon Yunusov IELTS Boost",

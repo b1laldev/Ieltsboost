@@ -1,4 +1,4 @@
-# IELTS Boost — Anasxon Yunosov
+# IELTS Boost — Anasxon Yunusov
 
 Next.js (static export) site. Black & white, light/dark, SEO-ready (sitemap, robots, JSON-LD, OG).
 
