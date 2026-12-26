@@ -50,7 +50,7 @@ const en = {
     facts: [
       { k: "10+ years", v: "Teaching experience." },
       { k: "CELTA · Pass", v: "Cambridge English Level 5 Certificate in Teaching English to Speakers of Other Languages, August 2022." },
-      { k: "IELTS 8.0", v: "Academic, October 2026: Listening 8.5, Reading 9.0, Writing 6.5, Speaking 7.5. CEFR level C1." },
+      { k: "IELTS 8.0", v: "Academic, overall 8.0. Best Academic Results: Listening 9.0, Reading 9.0, Writing 7.5, Speaking 8.5. CEFR level C1." },
       { k: "British Council", v: "IELTS teacher training seminar on Writing and Speaking, 7 hours, 13 May 2025." },
       { k: "CEFR C1 · Duolingo 135", v: "State Test Center (Uzbekistan) certificate, level C1, December 2022. Duolingo English Test, overall 135, September 2022." },
     ],
@@ -168,7 +168,7 @@ const uz: Dict = {
     facts: [
       { k: "10+ yil", v: "O‘qituvchilik tajribasi." },
       { k: "CELTA · Pass", v: "Cambridge English Level 5 — ingliz tilini o‘qitish bo‘yicha xalqaro sertifikat, 2022-yil avgust." },
-      { k: "IELTS 8.0", v: "Academic, 2026-yil oktyabr: Listening 8.5, Reading 9.0, Writing 6.5, Speaking 7.5. CEFR C1 darajasi." },
+      { k: "IELTS 8.0", v: "Academic, umumiy 8.0. Best Academic Results: Listening 9.0, Reading 9.0, Writing 7.5, Speaking 8.5. CEFR C1 darajasi." },
       { k: "British Council", v: "IELTS o‘qituvchilari uchun Writing va Speaking bo‘yicha trening seminari, 7 soat, 2025-yil 13-may." },
       { k: "CEFR C1 · Duolingo 135", v: "O‘zbekiston Davlat test markazi sertifikati, C1 darajasi, 2022-yil dekabr. Duolingo English Test, umumiy 135, 2022-yil sentyabr." },
     ],
