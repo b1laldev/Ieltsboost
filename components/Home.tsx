@@ -13,7 +13,7 @@ import { STUDENTS } from "@/lib/students";
 import { asset, SITE_URL, NAME, BRAND, TELEGRAM, CHANNEL, MAPS } from "@/lib/site";
 import { dicts, localePath, type Locale } from "@/lib/i18n";
 
-const CERT_FILES = ["ielts-2026", "celta", "british-council", "ielts-retake-2025", "ielts-2025", "duolingo", "cefr"] as const;
+const CERT_FILES = ["ielts-2026", "ielts-2026-may", "celta", "british-council", "ielts-retake-2025", "ielts-2025", "duolingo", "cefr"] as const;
 
 function buildLd(locale: Locale) {
   const t = dicts[locale];

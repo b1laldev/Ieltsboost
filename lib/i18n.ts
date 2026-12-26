@@ -61,6 +61,7 @@ const en = {
     enlarge: "Enlarge",
     items: [
       { title: "IELTS Academic 8.0", meta: "Oct 2026 · L 8.5 R 9.0 W 6.5 S 7.5", alt: "IELTS Academic Test Report Form, overall 8.0, October 2026" },
+      { title: "IELTS Academic 7.5", meta: "May 2026 · L 8.0 R 7.5 W 7.5 S 7.5", alt: "IELTS Academic Test Report Form, overall 7.5, May 2026" },
       { title: "CELTA — Pass", meta: "Cambridge, Aug 2022", alt: "CELTA certificate, Cambridge Assessment English" },
       { title: "IELTS teacher training", meta: "British Council, May 2025", alt: "British Council IELTS Teacher Training Seminar certificate" },
       { title: "IELTS Academic 8.0", meta: "Aug 2025 · Speaking retake 8.5", alt: "IELTS Academic Test Report Form with One Skill Retake: Speaking, overall 8.0, August 2025" },
@@ -178,6 +179,7 @@ const uz: Dict = {
     enlarge: "Kattalashtirish",
     items: [
       { title: "IELTS Academic 8.0", meta: "2026-yil oktyabr · L 8.5 R 9.0 W 6.5 S 7.5", alt: "IELTS Academic natija varaqasi, umumiy 8.0, 2026-yil oktyabr" },
+      { title: "IELTS Academic 7.5", meta: "2026-yil may · L 8.0 R 7.5 W 7.5 S 7.5", alt: "IELTS Academic natija varaqasi, umumiy 7.5, 2026-yil may" },
       { title: "CELTA — Pass", meta: "Cambridge, 2022-yil avgust", alt: "CELTA sertifikati, Cambridge Assessment English" },
       { title: "IELTS o‘qituvchilar treningi", meta: "British Council, 2025-yil may", alt: "British Council IELTS o‘qituvchilar treningi sertifikati" },
       { title: "IELTS Academic 8.0", meta: "2025-yil avgust · Speaking retake 8.5", alt: "IELTS Academic natija varaqasi, Speaking qayta topshirilgan, umumiy 8.0, 2025-yil avgust" },
